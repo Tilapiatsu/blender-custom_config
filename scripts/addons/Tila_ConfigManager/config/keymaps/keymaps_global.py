@@ -2651,7 +2651,7 @@ class TILA_Config_Keymaps(TILA_Config_Keymaps_Base):
             radius={
                 "data_path_primary": "tool_settings.sculpt.brush.size",
                 "data_path_secondary": "tool_settings.sculpt.unified_paint_settings.size",
-                "use_secondary": "tool_settings.sculpt.unified_paint_settings.use_unified_size",
+                "use_secondary": "tool_settings.sculpt.brush.use_unified_size",
                 "rotation_path": "tool_settings.sculpt.brush.texture_slot.angle",
                 "color_path": "tool_settings.sculpt.brush.cursor_color_add",
                 "image_id": "tool_settings.sculpt.brush",
@@ -2665,7 +2665,7 @@ class TILA_Config_Keymaps(TILA_Config_Keymaps_Base):
             opacity={
                 "data_path_primary": "tool_settings.sculpt.brush.strength",
                 "data_path_secondary": "tool_settings.sculpt.unified_paint_settings.strength",
-                "use_secondary": "tool_settings.sculpt.unified_paint_settings.use_unified_strength",
+                "use_secondary": "tool_settings.sculpt.brush.use_unified_strength",
                 "rotation_path": "tool_settings.sculpt.brush.texture_slot.angle",
                 "color_path": "tool_settings.sculpt.brush.cursor_color_add",
                 "image_id": "tool_settings.sculpt.brush",
