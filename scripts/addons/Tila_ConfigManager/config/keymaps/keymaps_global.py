@@ -3247,7 +3247,7 @@ class TILA_Config_Keymaps(TILA_Config_Keymaps_Base):
             radius={
                 "data_path_primary": "tool_settings.weight_paint.brush.size",
                 "data_path_secondary": "tool_settings.weight_paint.unified_paint_settings.size",
-                "use_secondary": "tool_settings.weight_paint.unified_paint_settings.use_unified_size",
+                "use_secondary": "tool_settings.weight_paint.brush.use_unified_size",
                 "rotation_path": "tool_settings.weight_paint.brush.texture_slot.angle",
                 "color_path": "tool_settings.weight_paint.brush.cursor_color_add",
                 "image_id": "tool_settings.weight_paint.brush",
@@ -3260,8 +3260,8 @@ class TILA_Config_Keymaps(TILA_Config_Keymaps_Base):
             },
             opacity={
                 "data_path_primary": "tool_settings.weight_paint.brush.strength",
-                "data_path_secondary": "tool_settings.unified_paint_settings.strength",
-                "use_secondary": "tool_settings.unified_paint_settings.use_unified_strength",
+                "data_path_secondary": "tool_settings.weight_paint.unified_paint_settings.strength",
+                "use_secondary": "tool_settings.weight_paint.brush.use_unified_strength",
                 "rotation_path": "tool_settings.weight_paint.brush.texture_slot.angle",
                 "color_path": "tool_settings.weight_paint.brush.cursor_color_add",
                 "image_id": "tool_settings.weight_paint.brush",
@@ -3274,8 +3274,8 @@ class TILA_Config_Keymaps(TILA_Config_Keymaps_Base):
             },
             weight={
                 "data_path_primary": "tool_settings.weight_paint.brush.weight",
-                "data_path_secondary": "tool_settings.unified_paint_settings.weight",
-                "use_secondary": "tool_settings.unified_paint_settings.use_unified_weight",
+                "data_path_secondary": "tool_settings.weight_paint.unified_paint_settings.weight",
+                "use_secondary": "tool_settings.weight_paint.brush.use_unified_weight",
                 "rotation_path": "tool_settings.weight_paint.brush.texture_slot.angle",
                 "color_path": "tool_settings.weight_paint.brush.cursor_color_add",
                 "image_id": "tool_settings.weight_paint.brush",
